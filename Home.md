@@ -1,15 +1,16 @@
-# EarthWalkSoftware/debian-base
+# EarthWalkSoftware/debian-base-gui
 
-*EarthWalkSoftware/debian-base* is a version of the [nimmis/docker-ubuntu](https://github.com/nimmis/docker-ubuntu) docker image modified for use with *Debian 9*.  It adds several system utilities and libraries that are nominally required to properly utilize the *library/debian* docker image, and adds system initialization and supervisor functions for better control.  
+## debian-base-gui
+*earthwalksoftware/debian-base-gui* builds upon *earthwalksoftware/debian-base* to include basic graphical dialog packages and framework setup.  
 
 ____
 
 The following Wiki pages are available:
 
-  - [debian-base](https://github.com/EarthWalkSoftware/debian-base/wiki/debian-base)  
-    + An overview of Debian-Base.
+  - [debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki/debian-base-gui)  
+    + An overview of **debian-base-gui**.
 
-  - [Docker Tags](https://github.com/EarthWalkSoftware/debian-base/wiki/Docker-Tags)  
+  - [Docker Tags](https://github.com/EarthWalkSoftware/debian-base-gui/wiki/Docker-Tags)  
     + How to understand the Docker Tags.
 
 -----
