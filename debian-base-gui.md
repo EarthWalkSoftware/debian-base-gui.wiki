@@ -56,12 +56,12 @@ Used to set the docker host's display to use. Normally, set to the default host 
 #### Volumes
 
 - *X11-unix*  
-Maps the *docker container*'s to the *docker host*'s X11 driver. Normally set to  
+Maps the *docker container*'s X11 driver to the *docker host*'s X11 driver. Normally set to  
 
     -v /tmp/.X11-unix:/tmp/.X11-unix  
 
 - *docker.xauth*  
-Maps the docker container's to the docker host's xauth file.  Normally set to  
+Maps the docker container's xauth file to the docker host's xauth file.  Normally set to  
 
     -v /tmp/.docker.xauth:/tmp/.docker.xauth  
 
