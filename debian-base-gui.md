@@ -100,25 +100,25 @@ This setting may be changed in the Dockerfile (using the RUN command) when build
 
 ------
 ### The name's too long! (or, how to localize a docker image from a repository)
-This can be resolved in 3 steps:
+So, rename it to something shorter.
 
-- Pull the image down to the local docker host:  
+Pull the image down to the local docker host:  
 
     docker pull earthwalksoftware/debian-base-gui:latest  
 
-- Tag the new image with a shorter name (e.g. - *debian-base-gui:1.0.0*):  
+Tag the new image with a shorter name (e.g. - *debian-base-gui:latest*):  
 
-    docker tag earthwalksoftware/debian-base-gui:latest debian-base-gui:1.0.0  
+    docker tag earthwalksoftware/debian-base-gui:latest debian-base-gui:latest  
 
-- Remove the original image tag:  
+Remove the original image tag:  
 
     docker rmi earthwalksoftware/debian-base-gui:latest  
 
-- View docker images  
+View docker images  
 
     docker images  
 
-The *debian-base-gui:1.0.0* image is now located on the local docker host.
+The **debian-base-gui:latest** image is now located on the local docker host, and may be referred to as **debian-base-gui**.
 
 ------
 ### Security concerns
