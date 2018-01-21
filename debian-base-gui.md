@@ -76,7 +76,8 @@ ______
 #### Test 1
 Copy the docker command above (*Creating a container*) and paste it into a docker host command line to create a temporary docker container named *gui*.  At the *bash* prompt (#), enter the following command:
 
-    apt install mousepad  
+    apt-get update
+    apt-get install mousepad  
     /usr/bin/mousepad  
 
 A graphical dialog should appear containing the *mousepad* editor main window.  Exit the *mousepad* program, then exit the container (*exit* 2 times).
