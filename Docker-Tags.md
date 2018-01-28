@@ -46,6 +46,7 @@ The following table shows the relationship between the current **Docker Tag** _n
     <tr>
       <td>1.0.1</td>
       <td>9.2</td>
+      <td>9.2</td>
     </tr>
     <tr>
       <td>9.2</td>
