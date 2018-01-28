@@ -17,32 +17,36 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
-      <td style="color:blue;">latest</td>
+      <td>latest</td>
+      <td>2.0.1</td>
+      <td>9.3</td>
+    </tr>
+    <tr>
+      <td>2.0.1</td>
+      <td>2.0.1</td>
+      <td>9.3</td>
+    </tr>
+    <tr>
+      <td>2.0.0</td>
       <td>2.0.0</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td style="text-align:center;">2.0.0</td>
-      <td style="text-align:center;">2.0.0</td>
-      <td style="text-align:center;">9.3</td>
-    </tr>
-    <tr>
-      <td style="text-align:center;">9.3</td>
-      <td style="text-align:center;">9.3</td>
-      <td style="text-align:center;">9.3</td>
+      <td>9.3</td>
+      <td>9.3</td>
+      <td>9.3</td>
     </tr>
     <tr>
       <td colspan=3>&nbsp;</td>
     </tr>
     <tr>
-      <td style="text-align:center;">1.0.0</td>
-      <td style="text-align:center;">1.0.1</td>
-      <td style="text-align:center;">9.2</td>
+      <td>1.0.1</td>
+      <td>9.2</td>
     </tr>
     <tr>
-      <td style="text-align:center;">9.2</td>
-      <td style="text-align:center;">9.2</td>
-      <td style="text-align:center;">9.2</td>
+      <td>9.2</td>
+      <td>9.2</td>
+      <td>9.2</td>
     </tr>
   </tbody>
 </table>  
